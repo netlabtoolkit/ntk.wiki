@@ -8,7 +8,7 @@ If you have run the server locally previously, delete the "node_modules" directo
 Copy the "server" directory over to your Galileo.
 
 ```
-scp ./server root@your.galileo.ip.address:~/
+scp -r ./server root@your.galileo.ip.address:~/
 ```
 
 Login to your Galileo and make sure it is connected to the internet.
