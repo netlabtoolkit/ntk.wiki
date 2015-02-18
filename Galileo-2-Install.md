@@ -1,4 +1,7 @@
-Run the "npm run build" from your desktop/laptop.
+Run the "npm run build" from your desktop/laptop:
+```
+npm run build
+```
 
 If you have run the server locally previously, delete the "node_modules" directory in the "server" directory as you will have to run "npm install" on the Galileo anyway.
 
