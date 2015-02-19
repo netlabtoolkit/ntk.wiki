@@ -1,3 +1,7 @@
+The image you use for the Galileo must have a fairly recent version of node. We recommend following these instructions:
+
+https://software.intel.com/en-us/node/530415
+
 Run the "npm run build" from your desktop/laptop:
 ```
 npm run build
