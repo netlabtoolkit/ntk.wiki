@@ -15,7 +15,7 @@ Login to your Galileo and make sure it is connected to the internet.
 
 Update the time by running this on the Galileo: 
 ```
-rdate pool.ntp.org
+rdate time.nist.gov
  ```
 This is so you can securely access the npm database. Run "date" to make sure that the date is correct.
 ```
