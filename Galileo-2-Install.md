@@ -35,3 +35,4 @@ npm install
 To then start NTK, run the following from the server directory:
 ```
 node netlabserver.js galileo
+```
