@@ -36,3 +36,6 @@ To then start NTK, run the following from the server directory:
 ```
 node netlabserver.js galileo
 ```
+
+*Note:
+The "widget server" on the galileo is temporarily disabled as we make performance improvements. Because of this you will need to load http://my.galileo.ip.address/#server in one chrome browser (this can be on another computer even but make sure that it is a new window and not a tab as de-focusing the tab causes the app to pause), and then access NTK normally via http://my.galileo.ip.address/
