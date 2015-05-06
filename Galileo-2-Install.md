@@ -1,8 +1,8 @@
-The image you use for the Galileo must have a fairly recent version of node. We recommend following these instructions:
+The image you use for the Galileo must have a fairly recent version of node. We recommend the following "Intel® Galileo Board Micro-SD Card Linux Operating System Image":
 
-https://software.intel.com/en-us/node/530415
+https://software.intel.com/en-us/iot/hardware/galileo/downloads
 
-Run the "npm run build" from your desktop/laptop:
+Once your image is installed and running on the galileo, run "npm run build" from your desktop/laptop in the NTK directory:
 ```
 npm run build
 ```
@@ -31,3 +31,7 @@ Change into the server directory you copied over and run "npm install":
 cd ~/server
 npm install
 ```
+
+To then start NTK, run the following from the server directory:
+```
+node netlabserver.js galileo
