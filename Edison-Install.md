@@ -20,7 +20,7 @@ Change into the server directory you copied over and run "npm install":
 cd ~/server
 npm install
 ```
-#Other Dependencies
+###Other Dependencies
 The Edison does not come with fontconfig installed by default. In order to use the autonomous mode on the Edison you will need this dependency.
 
 http://freetype.org/
