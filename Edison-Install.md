@@ -1,4 +1,6 @@
-Install the latest image for Edison from the Intel website.
+Install the latest image for Edison from the Intel website here:
+
+http://www.intel.com/edison/getstarted
 
 ###Build NTK and Copy to the Edison
 Once your image is installed and running on the Edison, run "npm run build" from your desktop/laptop in the NTK directory:
