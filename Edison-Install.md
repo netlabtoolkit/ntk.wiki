@@ -5,7 +5,7 @@ Once your image is installed and running on the Edison, run "npm run build" from
 npm run build
 ```
 
-If you have run the server locally previously, delete the "node_modules" directory in the "server" directory as you will have to run "npm install" on the Galileo anyway.
+If you have run the server locally previously, delete the "node_modules" directory in the "server" directory as you will have to run "npm install" on the Edison anyway.
 
 Copy the "server" directory over to your Edison.
 
