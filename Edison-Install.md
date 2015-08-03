@@ -1,5 +1,6 @@
 Install the latest image for Edison from the Intel website.
 
+###Build NTK and Copy to the Edison
 Once your image is installed and running on the Edison, run "npm run build" from your desktop/laptop in the NTK directory:
 ```
 npm run build
@@ -20,7 +21,7 @@ Change into the server directory you copied over and run "npm install":
 cd ~/server
 npm install
 ```
-###Other Dependencies
+###Install Dependencies
 The Edison does not come with fontconfig installed by default. In order to use the autonomous mode on the Edison you will need this dependency.
 
 http://freetype.org/
@@ -33,6 +34,7 @@ Finally, if you want to run NTK without having to be logged in, install "forever
 npm install forever -g
 ```
 
+###Running NTK on the Edison
 To then start NTK in the background, run the following from the server directory:
 ```
 forever start netlabserver.js edison
