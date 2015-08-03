@@ -25,6 +25,7 @@ npm install
 The Edison does not come with fontconfig installed by default. In order to use the autonomous mode on the Edison you will need this dependency.
 
 http://freetype.org/
+
 http://www.freedesktop.org/wiki/Software/fontconfig/
 
 Install by compiling the freetype AND fontconfig sources onto the Edison in that order.
